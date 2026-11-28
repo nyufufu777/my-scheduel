@@ -94,7 +94,7 @@ window.GUIDE_TRIP = {
     '2026-12-03': {
       heading: 're:Play後は翌朝04:00の帰国集合へ',
       steps: [
-        'Japan Wrap-up（JPN101）はVenetian Theatreで15:00〜17:00、14:30開場・参加登録不要。今の16:00 COM313と重なるため、参加する場合は行き先を選ぶ。',
+        '14:00にCaesars Palaceを出発し、Venetian Theatreで15:00〜17:00のJapan Wrap-up Session（JPN101）に参加。14:30開場・参加登録不要。',
         're:PlayはAllegiant Stadium、18:30〜22:30。事前登録不要、バッジ持参。大きな荷物は部屋に置き、AWS Eventsでシャトル乗り場・時刻を確認。',
         '個人のre:Play参加予定は20:30まで。ホテルに戻ったら荷造り・精算の準備を済ませ、翌朝04:00の集合に備える。'
       ],
